@@ -5,17 +5,16 @@
  *
  * Designed in the HitPay SaaS aesthetic: clean, minimal, human-crafted with precision.
  * Author: Chamika Sandeepa
- * Version: 1.2.18
+ * Version: 1.2.25
  */
 
 $appConfig = [
     'name' => 'C-Script LocalHost Panel',
-    'version' => '1.2.18',
+    'version' => '1.2.25',
     'tagline' => 'Modern, High-Performance Local Development Suite for Windows',
-    'description' => 'Share Site tunnels now handle localhost.run banner output and public URL detection more reliably, with improved ngrok installation and retry. SQL editing also includes long-script visibility, synchronized line numbers, autosave, and recoverable drafts.',
+    'description' => 'Create and import Node.js projects from built-in or GitHub templates, interact with running processes in the console, and reuse custom templates. Includes managed runtimes, reliable previews, and the framework-aware dependency manager introduced in recent releases.',
     'siteUrl' => 'https://c-script.opik.net/',
     'githubUrl' => 'https://github.com/CHAMI-csr/c-script-localhost-panel',
-    'releaseDate' => 'November 19, 2026',
     'currentYear' => date('Y'),
     'downloadSize' => '123 MB',
     'supportedWindows' => 'Windows 10 (1903+) & Windows 11 (64-bit)'
@@ -30,7 +29,7 @@ $appConfig = [
   
   <title><?php echo htmlspecialchars($appConfig['name']); ?> — <?php echo htmlspecialchars($appConfig['tagline']); ?></title>
   <meta name="description" content="<?php echo htmlspecialchars($appConfig['description']); ?>">
-  <meta name="keywords" content="c-script localhost panel, windows php panel, nginx windows, local development, mariadb windows, laravel windows, herd alternative, xampp alternative, laragon alternative, wildcard ssl test domain">
+  <meta name="keywords" content="c-script localhost panel, Windows PHP development, Node.js project manager, Vite preview, Next.js Windows, npm dependencies, NGINX Windows, MariaDB, Laravel Windows, local development">
   <meta name="author" content="Chamika Sandeepa">
   <link rel="canonical" href="https://c-script.opik.net/">
 
@@ -39,18 +38,23 @@ $appConfig = [
   <meta property="og:url" content="https://c-script.opik.net/">
   <meta property="og:title" content="<?php echo htmlspecialchars($appConfig['name']); ?> — v<?php echo htmlspecialchars($appConfig['version']); ?>">
   <meta property="og:description" content="<?php echo htmlspecialchars($appConfig['description']); ?>">
-  <meta property="og:image" content="https://c-script.opik.net/assets/images/logo.png">
+  <meta property="og:image" content="https://c-script.opik.net/assets/images/c-script-wordmark.png">
+  <meta property="og:image:alt" content="C-Script Software Development brand logo">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1020">
+  <meta property="og:image:height" content="792">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:url" content="https://c-script.opik.net/">
   <meta name="twitter:title" content="<?php echo htmlspecialchars($appConfig['name']); ?> — v<?php echo htmlspecialchars($appConfig['version']); ?>">
   <meta name="twitter:description" content="<?php echo htmlspecialchars($appConfig['description']); ?>">
-  <meta name="twitter:image" content="https://c-script.opik.net/assets/images/logo.png">
+  <meta name="twitter:image" content="https://c-script.opik.net/assets/images/c-script-wordmark.png">
+  <meta name="twitter:image:alt" content="C-Script Software Development brand logo">
 
   <!-- Favicon -->
-  <link rel="icon" type="image/png" href="assets/images/logo.png">
-  <link rel="apple-touch-icon" href="assets/images/logo.png">
+  <link rel="icon" type="image/png" href="assets/images/logo.png?v=<?php echo rawurlencode($appConfig['version']); ?>">
+  <link rel="apple-touch-icon" href="assets/images/logo.png?v=<?php echo rawurlencode($appConfig['version']); ?>">
 
   <!-- Tailwind CSS via CDN -->
   <script src="https://cdn.tailwindcss.com"></script>

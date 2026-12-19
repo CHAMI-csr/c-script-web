@@ -11,7 +11,7 @@
         Everything You Need for Serious Local Web Development.
       </h2>
       <p class="text-base sm:text-lg text-slate-600 leading-relaxed">
-        Click through the developer engines below to preview how C-Script coordinates PHP, NGINX, MySQL, SSL, and Cloudflare in one unified workspace.
+        Click through the developer tools below to preview PHP, NGINX, MariaDB, Node.js projects, package management, and public tunnels in one workspace.
       </p>
     </div>
 
@@ -20,6 +20,9 @@
       <button class="tab-pill active px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold shrink-0 cursor-pointer flex items-center gap-1.5" data-feature="php">
         <span>🐘 PHP 8.5 &amp; Security Monitor</span>
         <span class="text-[10px] font-bold bg-indigo-500 text-white px-1.5 py-0.2 rounded-full">v1.2.6</span>
+      </button>
+      <button class="tab-pill px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 shrink-0 cursor-pointer" data-feature="node">
+        ⬢ Node.js Templates &amp; Console <span class="text-[10px] font-bold bg-emerald-100 text-emerald-800 px-1.5 py-0.2 rounded-full">v1.2.25</span>
       </button>
       <button class="tab-pill px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 shrink-0 cursor-pointer flex items-center gap-1.5" data-feature="laravel">
         <span>⚡ Laravel Tools &amp; Vite/HMR</span>
@@ -112,7 +115,7 @@
             </div>
 
             <div class="p-4 sm:p-5 font-mono text-xs sm:text-[13px] text-slate-300 leading-relaxed overflow-x-auto whitespace-pre selection:bg-indigo-600 selection:text-white" id="feature-tab-code">&lt;?php
-// C-Script LocalHost Panel v1.2.18 — PHP Runtime &amp; Security Check
+// C-Script LocalHost Panel v1.2.25 — PHP Runtime &amp; Security Check
 echo "Current PHP Version: " . PHP_VERSION . " (Active Support)\n";
 echo "Loaded Configuration: " . php_ini_loaded_file() . "\n";
 echo "Active Extensions: " . implode(', ', ['curl', 'mysqli', 'pdo_mysql', 'mbstring', 'openssl']);
