@@ -16,7 +16,7 @@
         </span>
         <span>C-Script v<?php echo htmlspecialchars($appConfig['version']); ?> is Live</span>
         <span class="text-slate-400">•</span>
-        <span class="text-indigo-600/90 font-medium">Reliable localhost.run URLs &amp; Easier ngrok Setup →</span>
+        <span class="text-indigo-600/90 font-medium">Node Project Templates &amp; Interactive Console →</span>
       </div>
 
       <!-- Main Headline -->
@@ -26,7 +26,7 @@
 
       <!-- Subtitle -->
       <p class="text-lg sm:text-xl text-slate-600 font-normal leading-relaxed max-w-2xl mx-auto mb-10">
-        Share Site now catches localhost.run URLs before terminal banners can hide them, strips control sequences, and understands linked or scheme-less URLs. v1.2.17 also added one-click ngrok installation and retry (an ngrok authtoken is required). Long SQL editing, autosave, and draft recovery remain available from v1.2.15.
+        v1.2.25 makes Node.js project creation more reliable, lets you interact with running processes in the console, and can import public GitHub starter repositories as reusable templates. The Node workspace builds on managed runtimes, dependable previews, and the component/dependency manager added in recent releases.
         <strong class="text-slate-800 font-semibold">No Docker required; your local stack stays on Windows.</strong>
       </p>
 

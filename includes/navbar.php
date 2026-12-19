@@ -6,7 +6,7 @@
       <!-- Logo & Brand -->
       <a href="#hero" class="flex items-center gap-3 group focus:outline-none">
         <div class="w-10 h-10 rounded-xl overflow-hidden shadow-md shadow-indigo-500/10 border border-slate-200 group-hover:scale-105 transition-transform duration-200">
-          <img src="assets/images/logo.png" alt="C-Script LocalHost Panel" class="w-full h-full object-cover">
+          <img src="assets/images/logo.png?v=<?php echo rawurlencode($appConfig['version']); ?>" alt="C-Script LocalHost Panel" class="w-full h-full object-cover">
         </div>
         <div class="flex flex-col">
           <div class="flex items-center gap-2">
@@ -18,7 +18,7 @@
             </span>
           </div>
           <span class="text-[11px] font-medium text-slate-500 tracking-tight -mt-0.5">
-            LocalHost Panel
+            Software Development
           </span>
         </div>
       </a>

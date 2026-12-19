@@ -194,6 +194,62 @@
             </tr>
 
             <tr>
+              <td class="font-semibold text-slate-900 py-4 px-6">Encrypted ngrok Tokens &amp; PHP/NGINX Smart Repair <span class="ml-1.5 px-2 py-0.5 rounded-full text-[10px] font-bold bg-violet-100 text-violet-800">Since v1.2.19</span></td>
+              <td class="bg-indigo-50/30 font-bold text-emerald-600 py-4 px-6">Windows-Encrypted Secrets + Backed-Up Repairs</td>
+              <td class="py-4 px-6 text-slate-500">Manual tunnel credentials / troubleshooting</td>
+              <td class="py-4 px-6 text-slate-500">Manual config repair</td>
+              <td class="py-4 px-6 text-slate-500">Manual diagnostics and repair</td>
+            </tr>
+
+            <tr>
+              <td class="font-semibold text-slate-900 py-4 px-6">Backup-Protected MariaDB Version Manager <span class="ml-1.5 px-2 py-0.5 rounded-full text-[10px] font-bold bg-violet-100 text-violet-800">Since v1.2.21</span></td>
+              <td class="bg-indigo-50/30 font-bold text-emerald-600 py-4 px-6">Verified Stable Updates + Automatic Rollback</td>
+              <td class="py-4 px-6 text-slate-500">Manual database upgrades</td>
+              <td class="py-4 px-6 text-slate-500">Manual version management</td>
+              <td class="py-4 px-6 text-slate-500">Manual runtime updates</td>
+            </tr>
+
+            <tr>
+              <td class="font-semibold text-slate-900 py-4 px-6">Managed Node.js Runtime &amp; Projects <span class="ml-1.5 px-2 py-0.5 rounded-full text-[10px] font-bold bg-violet-100 text-violet-800">Since v1.2.22</span></td>
+              <td class="bg-indigo-50/30 font-bold text-emerald-600 py-4 px-6">Verified Node + Vite / Next.js / Express</td>
+              <td class="py-4 px-6 text-slate-500">Separate Node setup</td>
+              <td class="py-4 px-6 text-slate-500">Separate runtime setup</td>
+              <td class="py-4 px-6 text-slate-500">Manual Node install</td>
+            </tr>
+
+            <tr>
+              <td class="font-semibold text-slate-900 py-4 px-6">Reliable Node Build &amp; Preview <span class="ml-1.5 px-2 py-0.5 rounded-full text-[10px] font-bold bg-violet-100 text-violet-800">Since v1.2.23</span></td>
+              <td class="bg-indigo-50/30 font-bold text-emerald-600 py-4 px-6">Build-First + Readiness-Checked Web View</td>
+              <td class="py-4 px-6 text-slate-500">Manual preview setup</td>
+              <td class="py-4 px-6 text-slate-500">Manual build and preview</td>
+              <td class="py-4 px-6 text-slate-500">Manual build and preview</td>
+            </tr>
+
+            <tr>
+              <td class="font-semibold text-slate-900 py-4 px-6">Framework Components &amp; Dependency Manager <span class="ml-1.5 px-2 py-0.5 rounded-full text-[10px] font-bold bg-violet-100 text-violet-800">Since v1.2.24</span></td>
+              <td class="bg-indigo-50/30 font-bold text-emerald-600 py-4 px-6">One-Click Install + Search / Update / Uninstall</td>
+              <td class="py-4 px-6 text-slate-500">Use npm in terminal</td>
+              <td class="py-4 px-6 text-slate-500">Use npm in terminal</td>
+              <td class="py-4 px-6 text-slate-500">Use npm in terminal</td>
+            </tr>
+
+            <tr>
+              <td class="font-semibold text-slate-900 py-4 px-6">GitHub Starter Import &amp; Reusable Templates <span class="ml-1.5 px-2 py-0.5 rounded-full text-[10px] font-bold bg-violet-100 text-violet-800">New v1.2.25</span></td>
+              <td class="bg-indigo-50/30 font-bold text-emerald-600 py-4 px-6">Safe Clone / Archive Fallback + Custom Templates</td>
+              <td class="py-4 px-6 text-slate-500">Manual clone and setup</td>
+              <td class="py-4 px-6 text-slate-500">Manual clone and setup</td>
+              <td class="py-4 px-6 text-slate-500">Manual template management</td>
+            </tr>
+
+            <tr>
+              <td class="font-semibold text-slate-900 py-4 px-6">Interactive Node Process Console <span class="ml-1.5 px-2 py-0.5 rounded-full text-[10px] font-bold bg-violet-100 text-violet-800">New v1.2.25</span></td>
+              <td class="bg-indigo-50/30 font-bold text-emerald-600 py-4 px-6">Safe, Bounded Input to Running Apps</td>
+              <td class="py-4 px-6 text-slate-500">External terminal</td>
+              <td class="py-4 px-6 text-slate-500">External terminal</td>
+              <td class="py-4 px-6 text-slate-500">External terminal</td>
+            </tr>
+
+            <tr>
               <td class="font-semibold text-slate-900 py-4 px-6">Instant Public Client Sharing</td>
               <td class="bg-indigo-50/30 font-bold text-emerald-600 py-4 px-6">Built-in Cloudflare Tunnel</td>
               <td class="py-4 px-6 text-rose-500">None</td>

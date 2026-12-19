@@ -11,8 +11,7 @@
         Built by Windows Developers, for Windows Developers.
       </h2>
       <p class="text-base sm:text-lg text-slate-600 leading-relaxed">
-        Stop fighting with WSL2 RAM spikes, broken virtual host paths, and conflicting port 80 services. 
-        C-Script gives you an ultra-lean, native environment that starts in a split second.
+        Stop fighting with WSL2 RAM spikes, broken virtual host paths, and conflicting port 80 services. C-Script brings PHP, NGINX, MariaDB, and a complete Node.js project workflow into one native Windows environment.
       </p>
     </div>
 
@@ -35,10 +34,10 @@
           </div>
           <span class="text-xs font-bold tracking-wider text-indigo-600 uppercase">Proactive Security &amp; Independent Runtimes</span>
           <h3 class="text-xl font-bold text-slate-900 mt-1 mb-3">
-            Multi-Version PHP Engine, Security Monitor &amp; SHA-256 Downloader
+            Multi-Version PHP Engine, Smart Repair, Security Monitor &amp; SHA-256 Downloader
           </h3>
           <p class="text-slate-600 text-sm leading-relaxed mb-6">
-            Easily toggle between PHP 8.1, 8.2, 8.3, 8.4, and 8.5. C-Script checks the official <code class="text-xs bg-slate-100 px-1.5 py-0.5 rounded text-slate-800">windows.php.net</code> release catalog every 6 hours, flags outdated, security-only, or EOL runtimes with proactive warnings, and installs 1-click security updates verified with <strong>SHA-256 checksums</strong>.
+            Easily toggle between PHP 8.1, 8.2, 8.3, 8.4, and 8.5. C-Script checks the official <code class="text-xs bg-slate-100 px-1.5 py-0.5 rounded text-slate-800">windows.php.net</code> release catalog every 6 hours, flags outdated, security-only, or EOL runtimes, and installs SHA-256 verified updates. v1.2.19 adds Smart Repair with config backups, PHP runtime/config diagnostics, safe extension and loader fixes, plus explicit approval for risky changes.
           </p>
         </div>
 
@@ -102,7 +101,7 @@
             Clean .test Domains, Wildcard SSL &amp; NGINX Status Pill
           </h3>
           <p class="text-slate-600 text-sm leading-relaxed mb-4">
-            Starting any site automatically launches NGINX, syncs your Windows <code class="text-xs bg-slate-100 px-1.5 py-0.5 rounded text-slate-800">hosts</code> file, and binds wildcard SSL certificates. Monitor live state via the sidebar status pill (<code class="text-xs bg-slate-100 px-1 py-0.5 rounded text-emerald-700">NGINX: 80</code>).
+            Starting any site automatically launches NGINX, syncs your Windows <code class="text-xs bg-slate-100 px-1.5 py-0.5 rounded text-slate-800">hosts</code> file, and binds wildcard SSL certificates. v1.2.19 can back up, diagnose, and safely repair NGINX configuration/SSL/PID issues; it detects port conflicts without killing other processes.
           </p>
         </div>
         <div class="text-xs font-medium text-emerald-600 flex items-center gap-1.5 pt-4 border-t border-slate-100">
@@ -124,7 +123,7 @@
             Reliable Share Site Tunnels
           </h3>
           <p class="text-slate-600 text-sm leading-relaxed mb-4">
-            Since v1.2.16, Share Site validates the local site and waits for Cloudflare readiness with improved SSH fallback. v1.2.18 handles localhost.run QR/ANSI banners without losing the public URL, cleans terminal control codes, and recognizes OSC-8 links or URLs without https://. v1.2.17 added ngrok install/repair and automatic retry; an ngrok authtoken is required for ngrok tunnels.
+            Share Site supports Cloudflare and optional ngrok tunnels. v1.2.19 securely stores a successfully used ngrok authtoken with Windows user encryption, reuses it for later tunnels, and provides controls to check or forget it—never falling back to plaintext storage. Earlier releases improved local validation, tunnel URL detection, and ngrok setup.
           </p>
         </div>
         <div class="text-xs font-mono text-slate-500 bg-slate-50 p-2.5 rounded-lg border border-slate-200">
@@ -246,6 +245,23 @@
         <div class="text-xs font-medium text-emerald-700 flex items-center gap-1.5 pt-4 border-t border-slate-100">
           <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
           <span>Composer setup • Artisan commands • Vite/HMR proxy</span>
+        </div>
+      </div>
+
+      <!-- Card: Node.js Project Ecosystem (v1.2.22+) -->
+      <div class="card-saas p-8 lg:col-span-2 flex flex-col justify-between border-2 border-emerald-400/40 bg-gradient-to-b from-emerald-50/20 via-white to-white relative overflow-hidden">
+        <div class="absolute top-4 right-4">
+          <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-100 text-emerald-800 border border-emerald-200">Expanded v1.2.22–1.2.25</span>
+        </div>
+        <div>
+          <div class="w-12 h-12 rounded-xl bg-emerald-50 border border-emerald-100 flex items-center justify-center mb-6 shadow-sm text-emerald-700 text-xl">⬢</div>
+          <span class="text-xs font-bold tracking-wider text-emerald-700 uppercase">Node.js Projects</span>
+          <h3 class="text-xl font-bold text-slate-900 mt-1 mb-3">Managed Node Runtimes, Reliable Previews &amp; Package Manager</h3>
+          <p class="text-slate-600 text-sm leading-relaxed mb-5">Install and select verified Node.js runtimes, create or manage Vite, Next.js, and Express projects, run scripts with scoped environments, and monitor live processes. Preview builds first, waits for the server to listen, and opens the working site in Web View. v1.2.24 added framework-aware components and searchable dependency management. v1.2.25 fixes Node project creation states, supports console input to running processes, and imports GitHub starters as reusable custom templates.</p>
+        </div>
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4 border-t border-slate-100 text-xs font-medium text-slate-700">
+          <span>✓ Tailwind &amp; TypeScript</span><span>✓ ESLint &amp; Prettier</span>
+          <span>✓ Vitest &amp; React Router</span><span>✓ Search / update / uninstall</span>
         </div>
       </div>
 

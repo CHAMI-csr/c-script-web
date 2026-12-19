@@ -74,15 +74,14 @@
         </div>
       </div>
 
-      <!-- Question: What's new in v1.2.18 -->
+      <!-- Question: What's new in v1.2.25 -->
       <div class="faq-item card-saas p-6 border border-slate-200 cursor-pointer">
         <div class="faq-trigger flex items-center justify-between gap-4">
-          <h3 class="text-base font-bold text-slate-900">What changed in Share Site in v1.2.18, and does ngrok need an account?</h3>
+          <h3 class="text-base font-bold text-slate-900">What Node.js project workflow improvements are new in v1.2.25?</h3>
           <span class="faq-icon text-slate-400 font-bold text-lg transition-transform duration-200">↓</span>
         </div>
         <div class="faq-content hidden mt-4 pt-4 border-t border-slate-100 text-sm text-slate-600 leading-relaxed">
-          <p>v1.2.18 fixes localhost.run Share Site timeouts caused by ANSI and QR banner output: it detects the URL early, strips terminal control sequences, recognizes OSC-8 links and scheme-less localhost.run URLs, and uses cleaner no-color SSH output. v1.2.17 added one-click ngrok installation and automatic retry, but starting an ngrok tunnel still requires an ngrok account authtoken. v1.2.16 added local-site validation and Cloudflare edge readiness. Earlier v1.2.15 SQL editor improvements keep long scripts visible and recoverable.</p>
-          <p class="mt-2">Existing v1.2.17 users can update in-app. New users can download the Setup installer or portable executable from the official GitHub release page.</p>
+          <p>v1.2.25 improves Node project creation and recovery, adds safe input to running processes in the interactive console, and supports importing public GitHub repositories as reusable custom templates (with a GitHub archive fallback if Git is unavailable). v1.2.24 added the framework-aware component/dependency manager; v1.2.23 improved build-first previews and readiness checks; v1.2.22 introduced managed Node runtimes and projects. Earlier updates added backup-protected MariaDB upgrades (v1.2.21) and SQL DELIMITER support (v1.2.20). Existing v1.2.24 users can update in-app, or choose Setup/portable from the official release page.</p>
         </div>
       </div>
 

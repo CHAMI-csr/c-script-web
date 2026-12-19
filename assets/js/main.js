@@ -83,26 +83,46 @@ function initMobileMenu() {
    -------------------------------------------------------------------------- */
 const FEATURE_DATA = {
   php: {
-    title: 'Multi-Version PHP (8.1 – 8.5) & Proactive Security Monitor',
-    subtitle: 'Switch PHP versions in 200ms with 6-hour security catalog checks and SHA-256 verified 1-click updates.',
-    badge: 'PHP security engine • v1.2.6+',
+    title: 'Multi-Version PHP (8.1 – 8.5), Security Monitor & Smart Repair',
+    subtitle: 'Switch PHP versions, install verified updates, and safely diagnose or repair PHP/NGINX configuration.',
+    badge: 'Smart Repair • Updated in v1.2.19',
     details: [
       'Proactive PHP Security Monitoring: Checks windows.php.net every 6 hours and flags outdated, security-only, or EOL runtimes.',
       '1-Click Security Patches & SHA-256 Verification: Validates official PHP downloads with SHA-256 checksums before installation.',
       'Instant toggle between PHP 8.1, 8.2, 8.3, 8.4, and recommended PHP 8.5.11 with pre-enabled extensions (curl, mysqli, pdo_mysql, mbstring, openssl, gd, zip).',
+      'Smart Repair creates configuration backups, tests PHP runtime/config separately, and validates NGINX before reload.',
+      'Detects port 80/443 conflicts without terminating another process; risky install, repair, or process actions need approval.',
       'Herd & XAMPP Independence: Runtimes stored safely in %APPDATA% — never deleted when uninstalling third-party apps.'
     ],
     codePreview: `<?php
-// C-Script LocalHost Panel v1.2.18 — PHP Runtime & Security Check
-echo "Current PHP Version: " . PHP_VERSION . " (Active Support)\\n";
-echo "Loaded Configuration: " . php_ini_loaded_file() . "\\n";
-echo "Active Extensions: " . implode(', ', ['curl', 'mysqli', 'pdo_mysql', 'mbstring', 'openssl']);
+// C-Script LocalHost Panel v1.2.25 — PHP & NGINX Smart Repair
+echo "PHP runtime: " . PHP_VERSION . "\\n";
+echo "Loaded config: " . php_ini_loaded_file() . "\\n";
+echo "Repair policy: backup → validate → approve risky actions";
 ?>`,
     terminalTitle: 'c-script-security • php -v',
-    terminalOutput: `[PHP Security Catalog] Checked windows.php.net/downloads/releases/releases.json
-✓ PHP 8.5.11 (Active Support until 2027-12-31) — SHA-256 Checksum Verified
-⚠ PHP 8.1.34 [EOL Warning] -> 1-Click Upgrade to PHP 8.5.11 Available
-⚡ Active Server: http://cms.test -> NGINX Reverse Proxy -> Port 8000`
+    terminalOutput: `[Smart Repair] PHP runtime check: passed • PHP configuration: issue found
+[Backup] php.ini snapshot created before repair
+[PHP] extension_dir fixed • loader references validated
+[NGINX] Configuration test passed • safe reload ready
+[Ports] 80/443 conflict detected • existing process left untouched`
+  },
+  node: {
+    title: 'Node.js Projects, Interactive Console & Templates',
+    subtitle: 'Create and import projects reliably, interact with running Node processes, and save GitHub starters as reusable templates.',
+    badge: 'Node workflow improvements • v1.2.25',
+    details: [
+      'Install and select verified Windows x64 Node.js runtimes; run npm, npx, Corepack, Yarn, pnpm, or Bun in scoped project environments.',
+      'Create and manage Vite, Next.js, and Express projects with detected scripts, frameworks, ports, and dependency state.',
+      'Project creation reports progress and preserves failed or interrupted creations as recoverable error cards.',
+      'Import public GitHub repositories through a safe Git clone, with a GitHub archive fallback when Git is unavailable.',
+      'Save an imported starter as a named custom template and reuse it for future scaffolds.',
+      'Send newline-terminated input to running Node processes from the interactive console; unsafe or oversized input is rejected.',
+      'Earlier versions added build-first preview, readiness checks, and the framework component/dependency manager.'
+    ],
+    codePreview: `// Node.js project workflow\nImport: public GitHub repository\nFallback: GitHub archive if Git is missing\nTemplate: save and reuse custom starters\nConsole: send input to a running process\nCreation: progress + recoverable error state`,
+    terminalTitle: 'node-project • console & templates',
+    terminalOutput: `[Scaffold] Project creation progress is visible\n[GitHub] Repository cloned • project scan complete\n[Template] Saved as “Company starter” for reuse\n[Console] Input sent to running Node process\n[Recovery] Failed creation is persisted as an error card`
   },
   laravel: {
     title: 'Laravel Project Workflows, Artisan & Vite/HMR',
@@ -214,12 +234,12 @@ WHERE E1.active = 1;`,
   tunnel: {
     title: 'Reliable Share Site Tunnels',
     subtitle: 'Reliable localhost.run URL detection, safer terminal parsing, and optional one-click ngrok setup.',
-    badge: 'Updated in v1.2.18',
+    badge: 'Updated in v1.2.19',
     details: [
       'Zero port-forwarding or router configuration needed.',
-      'Cloudflare Quick Tunnels need no token; ngrok is optional and requires an ngrok account authtoken.',
-      'Finds localhost.run links before large QR banners evict them from terminal output.',
-      'Strips terminal escape codes and recognizes OSC-8 links and supported hostnames without https://.',
+      'ngrok authtokens can be saved with Windows user encryption and reused; plaintext fallback is never used.',
+      'Users can check saved-token status or forget the encrypted token at any time.',
+      'Invalid tokens are not saved; Cloudflare Quick Tunnels remain available without an ngrok token.',
     ],
     codePreview: `# Share Site Tunnel Live Status
 Site: http://cms.test

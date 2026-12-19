@@ -60,7 +60,7 @@
             </div>
             <div class="flex items-start gap-2 text-xs text-indigo-700 font-medium">
               <span class="text-indigo-600 font-bold shrink-0">✨</span>
-              <span>Recent in v<?php echo htmlspecialchars($appConfig['version']); ?>: localhost.run URL detection through terminal banners, ANSI cleanup, and easier ngrok setup</span>
+              <span>Recent in v<?php echo htmlspecialchars($appConfig['version']); ?>: Node project creation fixes, interactive console input, and reusable GitHub repository templates</span>
             </div>
           </div>
         </div>
@@ -81,7 +81,7 @@
             <a href="https://github.com/CHAMI-csr/c-script-localhost-panel/releases/download/v<?php echo htmlspecialchars($appConfig['version']); ?>/C-Script-LocalHost-Panel-<?php echo htmlspecialchars($appConfig['version']); ?>.exe"
                class="text-[11px] font-semibold text-indigo-600 hover:text-indigo-800 transition-colors"
                onclick="showToast('Starting download of C-Script-LocalHost-Panel-<?php echo htmlspecialchars($appConfig['version']); ?>.exe...', 'success')">
-              Or download Portable Standalone (~111 MB) →
+              Or download Portable Standalone (~112 MB) →
             </a>
           </div>
         </div>
@@ -194,7 +194,7 @@
 
     </div>
 
-    <!-- What's New in v1.2.18 Release Highlights -->
+    <!-- What's New in v1.2.25 Release Highlights -->
     <div class="card-saas border border-indigo-200/80 bg-gradient-to-br from-indigo-50/40 via-white to-slate-50/60 rounded-2xl p-6 sm:p-8 max-w-6xl mx-auto mb-10 shadow-md">
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 mb-6 border-b border-slate-200/80">
         <div class="flex items-center gap-3">
@@ -209,7 +209,7 @@
               <h3 class="text-lg font-extrabold text-slate-900">What's New in Version <?php echo htmlspecialchars($appConfig['version']); ?></h3>
               <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-100 text-emerald-800 border border-emerald-200">Latest Release</span>
             </div>
-            <p class="text-xs text-slate-500 mt-0.5">Reliable localhost.run Sharing &amp; Easier ngrok Setup • Released <?php echo htmlspecialchars($appConfig['releaseDate']); ?></p>
+            <p class="text-xs text-slate-500 mt-0.5">Node Project Creation, Console &amp; Templates • v<?php echo htmlspecialchars($appConfig['version']); ?></p>
           </div>
         </div>
         <a href="https://github.com/CHAMI-csr/c-script-localhost-panel/releases/tag/v<?php echo htmlspecialchars($appConfig['version']); ?>" target="_blank" rel="noopener noreferrer"
@@ -220,25 +220,25 @@
 
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
         <div class="bg-white p-4 rounded-xl border border-slate-200/90 shadow-sm">
-          <h4 class="text-xs font-bold text-slate-900 mb-2">Find Tunnel URLs Before the Banner</h4>
-          <p class="text-xs text-slate-600 leading-relaxed">Share Site detects localhost.run URLs early, before large QR or ANSI banners push them out of terminal output.</p>
+          <h4 class="text-xs font-bold text-slate-900 mb-2">Import GitHub Starter Repositories</h4>
+          <p class="text-xs text-slate-600 leading-relaxed">Import public GitHub Node.js repositories with a safe Git clone; if Git is unavailable, GitHub projects can fall back to archive download. Projects are scanned and added to the Node dashboard.</p>
         </div>
         <div class="bg-white p-4 rounded-xl border border-slate-200/90 shadow-sm">
-          <h4 class="text-xs font-bold text-slate-900 mb-2">Cleaner Terminal URL Parsing</h4>
-          <p class="text-xs text-slate-600 leading-relaxed">ANSI colors, cursor effects, and carriage-return animations are stripped; OSC-8 hyperlink URLs and hostnames without https:// are recognized.</p>
+          <h4 class="text-xs font-bold text-slate-900 mb-2">Reusable Custom Templates</h4>
+          <p class="text-xs text-slate-600 leading-relaxed">Save imported repositories as named templates, reuse them to scaffold future projects, and manage saved templates from the Node project workflow.</p>
         </div>
         <div class="bg-white p-4 rounded-xl border border-slate-200/90 shadow-sm">
-          <h4 class="text-xs font-bold text-slate-900 mb-2">One-Click ngrok Setup</h4>
-          <p class="text-xs text-slate-600 leading-relaxed">v1.2.17 can install and validate ngrok, retry Share Site after setup, and manage app-owned or system installations. An ngrok authtoken is still required.</p>
+          <h4 class="text-xs font-bold text-slate-900 mb-2">Interactive Process Console</h4>
+          <p class="text-xs text-slate-600 leading-relaxed">Send input to running Node processes from the console. Input is echoed, newline-terminated, size-bounded, and rejected safely after the process exits.</p>
         </div>
         <div class="bg-white p-4 rounded-xl border border-slate-200/90 shadow-sm">
-          <h4 class="text-xs font-bold text-slate-900 mb-2">Plain, Safer Tunnel Output</h4>
-          <p class="text-xs text-slate-600 leading-relaxed">Uses a no-color SSH terminal, rejects admin.localhost.run as a public link, and provides cleaner timeout diagnostics.</p>
+          <h4 class="text-xs font-bold text-slate-900 mb-2">More Reliable Project Creation</h4>
+          <p class="text-xs text-slate-600 leading-relaxed">Scaffold progress now appears immediately; failed or interrupted project creation is saved as a clear error state instead of leaving the project stuck.</p>
         </div>
       </div>
 
       <div class="mt-5 pt-4 border-t border-slate-200/80 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-slate-600">
-        <div><strong class="text-slate-800">Upgrade Note:</strong> Existing <strong>v1.2.17</strong> installations can update through the in-app updater. New users can download Setup; the portable executable is also available. Windows installers are unsigned, so only run downloads from the official release page.</div>
+        <div><strong class="text-slate-800">Upgrade Note:</strong> Existing <strong>v1.2.24</strong> installations can update through the in-app updater. New users can download Setup; the portable executable is also available. Windows installers are unsigned, so only run downloads from the official release page.</div>
       </div>
     </div>
 
