@@ -5,7 +5,7 @@
       
       <!-- Logo & Brand -->
       <a href="#hero" class="flex items-center gap-3 group focus:outline-none">
-        <div class="w-10 h-10 rounded-xl overflow-hidden shadow-md shadow-indigo-500/10 border border-slate-200 group-hover:scale-105 transition-transform duration-200">
+        <div class="w-12 h-12 rounded-xl overflow-hidden shadow-md shadow-indigo-500/10 border border-slate-200 group-hover:scale-105 transition-transform duration-200">
           <img src="assets/images/logo.png?v=<?php echo rawurlencode($appConfig['version']); ?>" alt="C-Script LocalHost Panel" class="w-full h-full object-cover">
         </div>
         <div class="flex flex-col">

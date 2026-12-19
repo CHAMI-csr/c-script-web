@@ -8,13 +8,8 @@
       <div class="md:col-span-5 flex flex-col justify-between">
         <div>
           <img src="assets/images/c-script-wordmark.png" alt="C-Script Software Development" class="w-40 rounded-xl shadow-lg shadow-slate-900/10 mb-5" width="1020" height="792">
-          <div class="flex items-center gap-3 mb-4">
-            <div class="w-9 h-9 rounded-xl overflow-hidden shadow-sm border border-slate-200">
-              <img src="assets/images/logo.png?v=<?php echo rawurlencode($appConfig['version']); ?>" alt="C-Script LocalHost Panel" class="w-full h-full object-cover">
-            </div>
-            <span class="font-extrabold text-base tracking-tight text-slate-900">
-              C-Script LocalHost Panel
-            </span>
+          <div class="flex items-center gap-2 mb-4">
+            <span class="text-sm font-bold tracking-tight text-slate-700">LocalHost Panel</span>
             <span class="text-[11px] font-semibold text-slate-500 bg-slate-100 border border-slate-200 px-2 py-0.5 rounded-full">
               v<?php echo htmlspecialchars($appConfig['version']); ?>
             </span>
