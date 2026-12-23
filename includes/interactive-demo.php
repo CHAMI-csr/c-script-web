@@ -44,8 +44,11 @@
       <button class="tab-pill px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 shrink-0 cursor-pointer" data-feature="mail">
         📬 SMTP Mail Catcher
       </button>
+      <button class="tab-pill px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 shrink-0 cursor-pointer" data-feature="operations">
+        ⚙️ Tray, Logs &amp; Networking
+      </button>
       <button class="tab-pill px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 shrink-0 cursor-pointer" data-feature="ports">
-        🔍 Port Conflict Killer
+        🔍 Port Diagnostics
       </button>
     </div>
 

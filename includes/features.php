@@ -101,12 +101,12 @@
             Clean .test Domains, Wildcard SSL &amp; NGINX Status Pill
           </h3>
           <p class="text-slate-600 text-sm leading-relaxed mb-4">
-            Starting any site automatically launches NGINX, syncs your Windows <code class="text-xs bg-slate-100 px-1.5 py-0.5 rounded text-slate-800">hosts</code> file, and binds wildcard SSL certificates. v1.2.19 can back up, diagnose, and safely repair NGINX configuration/SSL/PID issues; it detects port conflicts without killing other processes.
+            Starting a site launches managed NGINX, syncs the Windows <code class="text-xs bg-slate-100 px-1.5 py-0.5 rounded text-slate-800">hosts</code> file, and routes its <code>.test</code> domain. Smart Repair backs up and validates NGINX fixes. Use mkcert for an explicitly approved, Windows-trusted wildcard certificate; self-signed HTTPS remains the fallback. Choose the compatible built-in PHP server or a dedicated per-site NGINX FastCGI worker when <code>php-cgi.exe</code> is available.
           </p>
         </div>
         <div class="text-xs font-medium text-emerald-600 flex items-center gap-1.5 pt-4 border-t border-slate-100">
           <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
-          <span>Auto-starts on site launch • Pre-trusted Root CA</span>
+          <span>Auto-starts on site launch • Trusted HTTPS setup available</span>
         </div>
       </div>
 
@@ -239,7 +239,7 @@
             Laravel Project Setup, Artisan &amp; Vite/HMR
           </h3>
           <p class="text-slate-600 text-sm leading-relaxed mb-4">
-            Create Laravel projects or install Composer dependencies from Add Site, then run common Artisan tasks in the panel. Automatic <code class="text-xs bg-slate-100 px-1 py-0.5 rounded text-slate-800">public/</code> routing and Vite/HMR proxying keep local workflows connected to your .test domain.
+            Create Laravel projects with Composer from Add Site. The app verifies the project and dependencies before registering it, checks/downloads Composer safely when needed, streams supported Artisan migrations, seeds, cache clears, and queue workers, and automatically proxies Vite/HMR through the site’s <code>.test</code> domain.
           </p>
         </div>
         <div class="text-xs font-medium text-emerald-700 flex items-center gap-1.5 pt-4 border-t border-slate-100">
@@ -257,7 +257,7 @@
           <div class="w-12 h-12 rounded-xl bg-emerald-50 border border-emerald-100 flex items-center justify-center mb-6 shadow-sm text-emerald-700 text-xl">⬢</div>
           <span class="text-xs font-bold tracking-wider text-emerald-700 uppercase">Node.js Projects</span>
           <h3 class="text-xl font-bold text-slate-900 mt-1 mb-3">Managed Node Runtimes, Reliable Previews &amp; Package Manager</h3>
-          <p class="text-slate-600 text-sm leading-relaxed mb-5">Install and select verified Node.js runtimes, create or manage Vite, Next.js, and Express projects, run scripts with scoped environments, and monitor live processes. Preview builds first, waits for the server to listen, and opens the working site in Web View. v1.2.24 added framework-aware components and searchable dependency management. v1.2.25 fixes Node project creation states, supports console input to running processes, and imports GitHub starters as reusable custom templates.</p>
+          <p class="text-slate-600 text-sm leading-relaxed mb-5">Install and select verified Node.js runtimes; create Vite, Next.js, and Express projects; import GitHub starters; and save reusable templates. Run project scripts in scoped environments and manage dependencies and framework components. Build-first previews wait for readiness and open in Web View. Inspect CPU and memory use, search bounded process logs, restart crashes with loop protection, and stop complete process trees. v1.2.25 adds interactive console input and clearer recovery for failed project creation.</p>
         </div>
         <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4 border-t border-slate-100 text-xs font-medium text-slate-700">
           <span>✓ Tailwind &amp; TypeScript</span><span>✓ ESLint &amp; Prettier</span>
@@ -265,7 +265,18 @@
         </div>
       </div>
 
-      <!-- Card 9: Port Scope & Conflict Killer -->
+      <!-- Card: MariaDB Version Manager -->
+      <div class="card-saas p-8 flex flex-col justify-between border-2 border-amber-300/70 bg-gradient-to-b from-amber-50/20 via-white to-white">
+        <div>
+          <div class="w-12 h-12 rounded-xl bg-amber-50 border border-amber-100 flex items-center justify-center mb-6 shadow-sm text-amber-700 text-xl">▤</div>
+          <span class="text-xs font-bold tracking-wider text-amber-700 uppercase">Database Maintenance</span>
+          <h3 class="text-xl font-bold text-slate-900 mt-1 mb-3">Backup-Protected MariaDB Version Manager</h3>
+          <p class="text-slate-600 text-sm leading-relaxed mb-4">View installed database versions, check the official stable catalog, and update app-managed MariaDB only after a complete logical backup. The updater verifies binaries, preserves data/configuration, blocks downgrades and externally managed MySQL services, and restores the previous runtime if validation fails.</p>
+        </div>
+        <div class="text-xs font-medium text-amber-800 bg-amber-50 px-3 py-1.5 rounded-lg border border-amber-100">Backup before update • Verified startup • Automatic rollback</div>
+      </div>
+
+      <!-- Card 9: Port Diagnostics -->
       <div class="card-saas p-8 flex flex-col justify-between">
         <div>
           <div class="w-12 h-12 rounded-xl bg-rose-50 border border-rose-100 flex items-center justify-center mb-6 shadow-sm">
@@ -275,14 +286,14 @@
           </div>
           <span class="text-xs font-bold tracking-wider text-rose-600 uppercase">Smart Port Scope</span>
           <h3 class="text-xl font-bold text-slate-900 mt-1 mb-3">
-            Port Conflict Killer &amp; Strict Port Reservation
+            Port Listener &amp; Conflict Detection
           </h3>
           <p class="text-slate-600 text-sm leading-relaxed mb-4">
-            Filter between <em>App &amp; Web Services</em> and <em>All System Ports</em> to release port 80/443/3306 in one click. Stopped site ports remain strictly reserved so new sites never collide.
+            Inspect listeners and identify processes occupying development ports before starting local services. The panel also detects port conflicts and helps you diagnose likely service collisions.
           </p>
         </div>
         <div class="text-xs font-medium text-rose-700 bg-rose-50 px-3 py-1.5 rounded-lg border border-rose-100">
-          Auto next-free-port allocation &amp; Port 80 guard
+          Port listener visibility • Conflict diagnostics
         </div>
       </div>
 
@@ -316,7 +327,7 @@
           <div class="w-12 h-12 rounded-xl bg-violet-50 border border-violet-100 flex items-center justify-center mb-6 shadow-sm text-violet-600 text-xl">⚙</div>
           <span class="text-xs font-bold tracking-wider text-violet-600 uppercase">Developer Operations</span>
           <h3 class="text-xl font-bold text-slate-900 mt-1 mb-3">Live Logs, Tray Controls &amp; Local Networking</h3>
-          <p class="text-slate-600 text-sm leading-relaxed mb-4">Tail service and PHP logs live, control services and sites from the system tray, fix Windows proxy bypass for local domains, create trusted HTTPS certificates, and choose per-site NGINX FastCGI or public tunnel options.</p>
+          <p class="text-slate-600 text-sm leading-relaxed mb-4">Use the system tray to start/stop NGINX, the database, PHP, or individual sites. Server Logs tails NGINX access/error, MariaDB/MySQL, and per-site PHP logs live, detects rotation, and discovers new files. Settings can add local domains to the Windows proxy bypass list; sites also offer direct-loopback-port access.</p>
         </div>
         <div class="text-xs font-medium text-violet-700 bg-violet-50 px-3 py-1.5 rounded-lg border border-violet-100">Live diagnostics • Trusted local HTTPS • FastCGI</div>
       </div>

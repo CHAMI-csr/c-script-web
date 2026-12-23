@@ -21,7 +21,7 @@
         </div>
 
         <div class="text-xs text-slate-500">
-          Designed &amp; developed by <a href="https://github.com/CHAMI-csr" target="_blank" class="font-semibold text-slate-800 hover:text-indigo-600 transition-colors">Chamika Sandeepa</a>.
+          Developer website: <a href="https://c-script.site/" target="_blank" rel="noopener noreferrer" class="font-semibold text-indigo-600 hover:text-indigo-800">c-script.site</a> · Designed &amp; developed by <a href="https://github.com/CHAMI-csr" target="_blank" class="font-semibold text-slate-800 hover:text-indigo-600 transition-colors">Chamika Sandeepa</a>.
         </div>
       </div>
 

@@ -129,8 +129,8 @@ echo "Repair policy: backup → validate → approve risky actions";
     subtitle: 'Create projects, install dependencies, run Artisan tasks, and keep Vite development assets working through local domains.',
     badge: 'Expanded in v1.2.7',
     details: [
-      'Create a Laravel project in an empty folder or install Composer dependencies for an existing project from Add Site.',
-      'Run common Artisan tasks such as migrations, database seeding, and cache clearing with streamed output in the panel.',
+      'Create a Laravel project or install dependencies from Add Site; non-empty non-Laravel folders are left untouched, and project registration waits for successful verification.',
+      'Run allow-listed migrations, database seeding, cache clearing, and queue workers with streamed output, runtime limits, and stop controls.',
       'Automatic Laravel Vite/HMR proxying routes development assets and the HMR WebSocket through the local .test domain.',
       'Laravel public/ document-root detection and server.php routing continue to work without manual configuration.'
     ],
@@ -183,8 +183,9 @@ Security: Directory traversal guard passed (Within project root)`
     details: [
       'Auto-Start on Site Launch: Starting any local site automatically boots NGINX, syncs Windows hosts, and updates reverse proxy rules.',
       'Real-Time Sidebar Status Pill: Monitor NGINX state (🟢 NGINX: 80 / 🟡 NGINX: off) directly from the sidebar footer on every screen.',
-      'Wildcard local HTTPS certificates with safer renewal and automatic repair of missing certificate references before NGINX starts.',
-      'Reloads are limited to the app-managed NGINX master, coalesced when requested concurrently, and skipped when proxy configuration is unchanged.'
+      'Generate trusted .test wildcard HTTPS certificates with mkcert after confirmation; self-signed certificates remain the automatic fallback.',
+      'Choose per-site built-in PHP or a dedicated NGINX FastCGI worker when the selected PHP build includes php-cgi.exe.',
+      'Reloads target the app-managed NGINX master only and are skipped when the generated proxy configuration is unchanged.'
     ],
     codePreview: `# Automated C-Script NGINX Virtual Host
 server {
@@ -208,14 +209,15 @@ server {
 🌐 Proxy Route: https://myproject.test -> 127.0.0.1:8000`
   },
   database: {
-    title: 'Long SQL Editor: Line Numbers, Autosave & Recovery',
-    subtitle: 'Keep large SQL scripts visible, aligned, and recoverable while you edit and scroll.',
-    badge: 'Updated in v1.2.15',
+    title: 'SQL Editor, MariaDB Version Manager & Recovery',
+    subtitle: 'Edit long SQL scripts, inspect schema, and maintain MariaDB versions with backup-protected updates.',
+    badge: 'Database maintenance • v1.2.21+',
     details: [
       'The editor no longer clips or turns blank/black past the initial viewport, and very large scripts remain editable without an artificial size limit.',
       'Synchronized line numbers cover every physical source line; unwrapped long lines scroll horizontally while numbers stay aligned.',
       'Changes autosave after a short delay; Ctrl+S saves the current file and Ctrl+Shift+S opens Save As.',
-      'Untitled queries are stored as recovery drafts and restored after an interrupted session; closing waits for pending writes.'
+      'Untitled queries are stored as recovery drafts and restored after an interrupted session; closing waits for pending writes.',
+      'Select a stable MariaDB release and update app-managed instances only after a complete backup; failures restore the previous runtime and downgrades are blocked.'
     ],
     codePreview: `-- Long SQL files stay visible and line-numbered
 SELECT E1.Name,
@@ -286,27 +288,46 @@ Subject: Order #10492 Confirmation
 Format: HTML (with embedded CSS) + Plain Text fallback
 Size: 14.2 KB | Attachments: invoice_10492.pdf`
   },
-  ports: {
-    title: 'Port Scanner, Conflict Killer & Reserved Port Guard',
-    subtitle: 'Never struggle with "Port 80 is already in use" or hijacked site ports again.',
-    badge: 'Conflict Resolver',
+  operations: {
+    title: 'System Tray, Live Logs & Local Networking',
+    subtitle: 'Control services and sites quickly, diagnose live output, and keep local domains reachable through desktop proxies.',
+    badge: 'Built-in Windows Developer Utilities',
     details: [
-      'Live scanner reveals exactly which process PID is occupying ports 80, 443, 3306, and 8000-9999.',
-      'Strict Port Conflict Prevention: Ports assigned to stopped sites remain permanently reserved and cannot be hijacked by new sites.',
-      'Auto Next Free Port Allocation: The Add Site modal automatically suggests the next available free port with zero guesswork.',
-      'Instant Port 80 conflict alerts if IIS, Apache, or Skype occupies port 80 when launching a site.'
+      'Tray menu offers per-service Start/Stop, Start All/Stop All, running-site shortcuts, and a link to Server Logs.',
+      'Server Logs streams app-managed NGINX access/error, MariaDB/MySQL, and per-site PHP logs; detects file rotation and newly created logs.',
+      'Embedded Web View bypasses system proxies for loopback, .test, and .localhost automatically.',
+      'Settings can add local addresses and registered site domains to the current-user Windows proxy bypass list while preserving existing entries.',
+      'Open a running site through its direct loopback port, or copy NekoBox TUN Direct rules when using transparent routing.',
+      'Use the app-managed local SMTP inbox, database viewer, themes, dashboard indicators, and Ctrl+K command palette.'
     ],
-    codePreview: `# Active Ports & Strict Reservation Guard
-Port 80   : [OCCUPIED] PID: 4128 (World Wide Web Publishing Service) -> [Resolve]
-Port 443  : [FREE] Ready for NGINX Wildcard SSL
-Port 3306 : [OCCUPIED] PID: 7812 (C-Script MariaDB 11.4) -> [Active]
-Port 8000 : [OCCUPIED] PID: 1140 (PHP 8.4 Built-in Server: cms)
-Port 8001 : [RESERVED] Assigned to stopped site "shop-api" (Protected)
-Port 8002 : [NEXT FREE] Auto-allocated for new site creation`,
+    codePreview: `# Desktop diagnostics & local network
+Tray: NGINX • Database • PHP • Sites
+Logs: NGINX / MariaDB / per-site PHP (live)
+Web View: proxy-bypassed for .test / loopback
+Proxy: current-user overrides preserved
+NekoBox: copy Direct domain rules`,
+    terminalTitle: 'c-script • system tools',
+    terminalOutput: `[Tray] Start/Stop All • site shortcuts • Server Logs
+[Logs] NGINX, database and PHP tails are live
+[Proxy] .test domains bypass Windows proxy
+[Direct] Site can open on its loopback port
+[Routing] NekoBox Direct rules ready to copy`
+  },
+  ports: {
+    title: 'Port Listener & Conflict Diagnostics',
+    subtitle: 'Check local service ports and identify potential conflicts while setting up your development environment.',
+    badge: 'Port Diagnostics',
+    details: [
+      'Inspect port usage to help diagnose collisions involving local web and database services.',
+      'Identify listeners that may be occupying a port needed by a development service.',
+      'Use the port view alongside the service dashboard when troubleshooting a failed startup.'
+    ],
+    codePreview: `# Local development port diagnostics
+Web services: inspect active listeners
+Database: inspect local port usage
+Action: identify a conflicting process before troubleshooting startup`,
     terminalTitle: 'c-script-ports • diagnostic',
-    terminalOutput: `⚡ Port 80 conflict detected with IIS / HTTP.sys
-Action Taken: Stopped conflicting service in 0.4s
-Port 80 is now cleanly assigned to C-Script NGINX Web Server. All .test domains operational.`
+    terminalOutput: `[Port Diagnostics] Local listeners and potential conflicts are available for review.\nUse the service dashboard to continue troubleshooting.`
   }
 };
 

@@ -13,7 +13,7 @@ $appConfig = [
     'version' => '1.2.25',
     'tagline' => 'Modern, High-Performance Local Development Suite for Windows',
     'description' => 'Create and import Node.js projects from built-in or GitHub templates, interact with running processes in the console, and reuse custom templates. Includes managed runtimes, reliable previews, and the framework-aware dependency manager introduced in recent releases.',
-    'siteUrl' => 'https://c-script.opik.net/',
+    'siteUrl' => 'https://c-script.site/',
     'githubUrl' => 'https://github.com/CHAMI-csr/c-script-localhost-panel',
     'currentYear' => date('Y'),
     'downloadSize' => '123 MB',
@@ -31,14 +31,14 @@ $appConfig = [
   <meta name="description" content="<?php echo htmlspecialchars($appConfig['description']); ?>">
   <meta name="keywords" content="c-script localhost panel, Windows PHP development, Node.js project manager, Vite preview, Next.js Windows, npm dependencies, NGINX Windows, MariaDB, Laravel Windows, local development">
   <meta name="author" content="Chamika Sandeepa">
-  <link rel="canonical" href="https://c-script.opik.net/">
+  <link rel="canonical" href="https://c-script.site/">
 
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://c-script.opik.net/">
+  <meta property="og:url" content="https://c-script.site/">
   <meta property="og:title" content="<?php echo htmlspecialchars($appConfig['name']); ?> — v<?php echo htmlspecialchars($appConfig['version']); ?>">
   <meta property="og:description" content="<?php echo htmlspecialchars($appConfig['description']); ?>">
-  <meta property="og:image" content="https://c-script.opik.net/assets/images/c-script-wordmark.png">
+  <meta property="og:image" content="https://c-script.site/assets/images/c-script-wordmark.png">
   <meta property="og:image:alt" content="C-Script Software Development brand logo">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1020">
@@ -46,10 +46,10 @@ $appConfig = [
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:url" content="https://c-script.opik.net/">
+  <meta name="twitter:url" content="https://c-script.site/">
   <meta name="twitter:title" content="<?php echo htmlspecialchars($appConfig['name']); ?> — v<?php echo htmlspecialchars($appConfig['version']); ?>">
   <meta name="twitter:description" content="<?php echo htmlspecialchars($appConfig['description']); ?>">
-  <meta name="twitter:image" content="https://c-script.opik.net/assets/images/c-script-wordmark.png">
+  <meta name="twitter:image" content="https://c-script.site/assets/images/c-script-wordmark.png">
   <meta name="twitter:image:alt" content="C-Script Software Development brand logo">
 
   <!-- Favicon -->
